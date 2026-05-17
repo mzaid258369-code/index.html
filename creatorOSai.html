@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CreatorOS AI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #050505;
+      overflow-x: hidden;
+    }
+
+    .glow {
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      border-radius: 999px;
+      filter: blur(120px);
+      z-index: -1;
+    }
+
+    .glass {
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(18px);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .gradient-text {
+      background: linear-gradient(to right, #a855f7, #3b82f6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .gradient-btn {
+      background: linear-gradient(to right, #9333ea, #2563eb);
+    }
+
+    .card-hover:hover {
+      transform: translateY(-8px);
+      transition: 0.3s ease;
+    }
+  </style>
+</head>
+<body class="text-white">
+
+  <!-- Background Effects -->
+  <div class="glow bg-purple-700/30 top-0 left-0"></div>
+  <div class="glow bg-blue-700/30 bottom-0 right-0"></div>
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-black/60 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div>
+        <h1 class="text-3xl font-black gradient-text">CreatorOS AI</h1>
+        <p class="text-xs text-gray-500">The AI Operating System for Creators</p>
+      </div>
+
+      <nav class="hidden md:flex gap-8 text-gray-300 text-sm">
+        <a href="#features" class="hover:text-white">Features</a>
+        <a href="#dashboard" class="hover:text-white">Dashboard</a>
+        <a href="#pricing" class="hover:text-white">Pricing</a>
+        <a href="#analytics" class="hover:text-white">Analytics</a>
+      </nav>
+
+      <div class="flex gap-3">
+        <button class="px-5 py-2 rounded-xl border border-white/10 hover:bg-white/10">Login</button>
+        <button class="gradient-btn px-5 py-2 rounded-xl font-semibold shadow-lg">Register</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="max-w-7xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-14 items-center">
+    <div>
+      <div class="inline-flex px-4 py-1 rounded-full border border-purple-500/30 bg-purple-500/10 text-purple-300 text-sm mb-5">
+        AI-Powered YouTube Automation Platform
+      </div>
+
+      <h2 class="text-5xl md:text-7xl font-black leading-tight">
+        Build Viral Faceless Channels on
+        <span class="gradient-text">Autopilot</span>
+      </h2>
+
+      <p class="mt-6 text-lg text-gray-400 max-w-2xl">
+        CreatorOS AI scans YouTube trends, finds high RPM USA niches, generates channels, scripts, thumbnails, SEO, analytics and automates your faceless content empire.
+      </p>
+
+      <div class="mt-10 flex flex-wrap gap-4">
+        <button class="gradient-btn px-8 py-4 rounded-2xl text-lg font-semibold shadow-xl">
+          Start 1 Day Free Trial
+        </button>
+
+        <button class="px-8 py-4 rounded-2xl border border-white/10 hover:bg-white/10 text-lg">
+          Watch Demo
+        </button>
+      </div>
+
+      <div class="grid grid-cols-3 gap-4 mt-12">
+        <div class="glass p-5 rounded-2xl">
+          <h3 class="text-3xl font-bold">100+</h3>
+          <p class="text-gray-400">AI Niches</p>
+        </div>
+
+        <div class="glass p-5 rounded-2xl">
+          <h3 class="text-3xl font-bold">95%</h3>
+          <p class="text-gray-400">Viral Accuracy</p>
+        </div>
+
+        <div class="glass p-5 rounded-2xl">
+          <h3 class="text-3xl font-bold">24/7</h3>
+          <p class="text-gray-400">Automation</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dashboard Preview -->
+    <div class="glass p-6 rounded-[32px] shadow-2xl">
+      <div class="flex items-center justify-between mb-6">
+        <div>
+          <h3 class="text-2xl font-bold">AI Dashboard</h3>
+          <p class="text-gray-400">Live Automation Engine</p>
+        </div>
+
+        <div class="px-4 py-2 rounded-full bg-green-500/20 text-green-400 text-sm">
+          System Online
+        </div>
+      </div>
+
+      <div class="space-y-5">
+        <div class="bg-black/40 p-5 rounded-2xl border border-white/5">
+          <div class="flex justify-between text-sm text-gray-400 mb-2">
+            <span>USA High RPM Scan</span>
+            <span>92%</span>
+          </div>
+
+          <div class="h-3 bg-gray-800 rounded-full">
+            <div class="h-3 rounded-full bg-gradient-to-r from-purple-500 to-blue-500 w-[92%]"></div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-4">
+          <div class="bg-black/40 p-5 rounded-2xl border border-white/5">
+            <p class="text-gray-400">Viral Score</p>
+            <h4 class="text-4xl font-black text-purple-400 mt-2">89%</h4>
+          </div>
+
+          <div class="bg-black/40 p-5 rounded-2xl border border-white/5">
+            <p class="text-gray-400">RPM Potential</p>
+            <h4 class="text-4xl font-black text-blue-400 mt-2">High</h4>
+          </div>
+        </div>
+
+        <div class="bg-black/40 p-5 rounded-2xl border border-white/5">
+          <div class="flex justify-between items-center mb-4">
+            <h4 class="font-semibold">Top AI Niches</h4>
+            <span class="text-xs text-gray-500">Updated Live</span>
+          </div>
+
+          <div class="space-y-3 text-sm">
+            <div class="p-3 rounded-xl bg-purple-500/10 border border-purple-500/10">AI Business Stories</div>
+            <div class="p-3 rounded-xl bg-blue-500/10 border border-blue-500/10">Luxury Tech Documentaries</div>
+            <div class="p-3 rounded-xl bg-purple-500/10 border border-purple-500/10">Faceless Finance Education</div>
+            <div class="p-3 rounded-xl bg-blue-500/10 border border-blue-500/10">Motivation & Self Growth</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="max-w-7xl mx-auto px-6 py-24">
+    <div class="text-center mb-16">
+      <h2 class="text-5xl font-black">Powerful AI Features</h2>
+      <p class="text-lg text-gray-400 mt-4">
+        Everything you need to build profitable faceless YouTube channels.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="glass p-7 rounded-3xl card-hover">
+        <h3 class="text-2xl font-bold">AI Niche Scanner</h3>
+        <p class="mt-3 text-gray-400">Find high RPM USA niches automatically.</p>
+      </div>
+
+      <div class="glass p-7 rounded-3xl card-hover">
+        <h3 class="text-2xl font-bold">Thumbnail AI</h3>
+        <p class="mt-3 text-gray-400">Generate CTR optimized thumbnails instantly.</p>
+      </div>
+
+      <div class="glass p-7 rounded-3xl card-hover">
+        <h3 class="text-2xl font-bold">SEO Generator</h3>
+        <p class="mt-3 text-gray-400">Titles, tags, hashtags & descriptions powered by AI.</p>
+      </div>
+
+      <div class="glass p-7 rounded-3xl card-hover">
+        <h3 class="text-2xl font-bold">Daily Viral Titles</h3>
+        <p class="mt-3 text-gray-400">10 fresh viral ideas generated every day.</p>
+      </div>
+
+      <div class="glass p-7 rounded-3xl card-hover">
+        <h3 class="text-2xl font-bold">Viral Analytics</h3>
+        <p class="mt-3 text-gray-400">See script, thumbnail & SEO viral scores.</p>
+      </div>
+
+      <div class="glass p-7 rounded-3xl card-hover">
+        <h3 class="text-2xl font-bold">Wallet System</h3>
+        <p class="mt-3 text-gray-400">Manage subscriptions & AI credits easily.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="py-24 bg-white/5 border-y border-white/10">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-5xl font-black">Flexible Pricing</h2>
+        <p class="text-lg text-gray-400 mt-4">Scale your creator business with AI automation.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <div class="glass p-8 rounded-3xl">
+          <h3 class="text-2xl font-bold">Free Trial</h3>
+          <div class="text-5xl font-black mt-5">1 Day</div>
+          <ul class="mt-8 space-y-4 text-gray-300">
+            <li>Limited AI Access</li>
+            <li>10 Niche Ideas</li>
+            <li>1 Channel Setup</li>
+          </ul>
+          <button class="gradient-btn w-full py-4 rounded-2xl mt-10 font-semibold">Start Free</button>
+        </div>
+
+        <div class="glass p-8 rounded-3xl">
+          <h3 class="text-2xl font-bold">Starter</h3>
+          <div class="text-5xl font-black mt-5">$15</div>
+          <ul class="mt-8 space-y-4 text-gray-300">
+            <li>100 Niche Scanner</li>
+            <li>Daily 10 Titles</li>
+            <li>Thumbnail AI</li>
+          </ul>
+          <button class="gradient-btn w-full py-4 rounded-2xl mt-10 font-semibold">Choose Plan</button>
+        </div>
+
+        <div class="p-8 rounded-3xl border border-purple-500 bg-gradient-to-b from-purple-500/20 to-blue-500/10 shadow-2xl shadow-purple-700/20">
+          <h3 class="text-2xl font-bold">Pro</h3>
+          <div class="text-5xl font-black mt-5">$30</div>
+          <ul class="mt-8 space-y-4 text-gray-300">
+            <li>Advanced Viral Analytics</li>
+            <li>Unlimited Scripts</li>
+            <li>AI Chat Assistant</li>
+          </ul>
+          <button class="gradient-btn w-full py-4 rounded-2xl mt-10 font-semibold">Most Popular</button>
+        </div>
+
+        <div class="glass p-8 rounded-3xl">
+          <h3 class="text-2xl font-bold">Yearly Elite</h3>
+          <div class="text-5xl font-black mt-5">$250</div>
+          <ul class="mt-8 space-y-4 text-gray-300">
+            <li>Everything Included</li>
+            <li>Priority Generation</li>
+            <li>Cloud AI Access</li>
+          </ul>
+          <button class="gradient-btn w-full py-4 rounded-2xl mt-10 font-semibold">Go Elite</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Analytics -->
+  <section id="analytics" class="max-w-7xl mx-auto px-6 py-24">
+    <div class="text-center mb-16">
+      <h2 class="text-5xl font-black">AI Viral Analytics</h2>
+      <p class="text-lg text-gray-400 mt-4">
+        Predict content performance before publishing.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="glass p-8 rounded-3xl text-center">
+        <p class="text-gray-400">Script Score</p>
+        <h3 class="text-5xl font-black gradient-text mt-4">91%</h3>
+      </div>
+
+      <div class="glass p-8 rounded-3xl text-center">
+        <p class="text-gray-400">Thumbnail Score</p>
+        <h3 class="text-5xl font-black gradient-text mt-4">88%</h3>
+      </div>
+
+      <div class="glass p-8 rounded-3xl text-center">
+        <p class="text-gray-400">SEO Score</p>
+        <h3 class="text-5xl font-black gradient-text mt-4">95%</h3>
+      </div>
+
+      <div class="glass p-8 rounded-3xl text-center">
+        <p class="text-gray-400">Viral Prediction</p>
+        <h3 class="text-5xl font-black gradient-text mt-4">89%</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 bg-black px-6 py-10">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <h2 class="text-3xl font-black gradient-text">CreatorOS AI</h2>
+        <p class="text-gray-500 mt-2">The AI Operating System for Creators</p>
+      </div>
+
+      <div class="flex gap-6 text-gray-400">
+        <a href="#" class="hover:text-white">Discord</a>
+        <a href="#" class="hover:text-white">Twitter</a>
+        <a href="#" class="hover:text-white">YouTube</a>
+        <a href="#" class="hover:text-white">Support</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
